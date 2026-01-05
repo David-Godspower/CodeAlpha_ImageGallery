@@ -14,7 +14,7 @@
         }
 
         body {
-            background-color: #1F2937; /* Dark Theme like your Portfolio */
+            background-color: #1F2937; /* Dark Theme */
             color: white;
             text-align: center;
         }
@@ -201,48 +201,48 @@
 
     <header>
         <h1>PCN Showcase Gallery</h1>
-        <p>A Curated Collection of Animation & Branding | Built by David Godspower Ajala</p>
+        <p>A Curated Collection of Animation & Branding | Built by <a href="https://david-godspower.github.io/david-portfolio/" target="_blank" style="color: gold; text-decoration: none;">David Godspower Ajala</a></p>
     </header>
 
     <div class="gallery-container">
         
         <div class="gallery-item" onclick="openLightbox();currentSlide(1)">
-            <img src="https://via.placeholder.com/600x400/000000/FFFFFF/?text=3D+Animation" alt="3D Animation">
+            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600&auto=format&fit=crop" alt="3D Animation Art">
             <div class="overlay">
                 <div class="text">3D Animation</div>
             </div>
         </div>
 
         <div class="gallery-item" onclick="openLightbox();currentSlide(2)">
-            <img src="https://via.placeholder.com/600x400/333333/FFFFFF/?text=Brand+Identity" alt="Brand Identity">
+            <img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?q=80&w=600&auto=format&fit=crop" alt="Brand Identity Stationery">
             <div class="overlay">
                 <div class="text">Brand Identity</div>
             </div>
         </div>
 
         <div class="gallery-item" onclick="openLightbox();currentSlide(3)">
-            <img src="https://via.placeholder.com/600x400/111111/gold/?text=Logo+Design" alt="Logo Design">
+            <img src="https://images.unsplash.com/photo-1634152962476-4b8a00e1915c?q=80&w=600&auto=format&fit=crop" alt="Gold Minimalist Logo">
             <div class="overlay">
                 <div class="text">Logo Design</div>
             </div>
         </div>
 
         <div class="gallery-item" onclick="openLightbox();currentSlide(4)">
-            <img src="https://via.placeholder.com/600x400/555555/FFFFFF/?text=Web+Development" alt="Web Development">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=600&auto=format&fit=crop" alt="Web Development Coding">
             <div class="overlay">
                 <div class="text">Web Development</div>
             </div>
         </div>
 
         <div class="gallery-item" onclick="openLightbox();currentSlide(5)">
-            <img src="https://via.placeholder.com/600x400/000000/gold/?text=Motion+Graphics" alt="Motion Graphics">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=600&auto=format&fit=crop" alt="Abstract Motion Graphics">
             <div class="overlay">
                 <div class="text">Motion Graphics</div>
             </div>
         </div>
 
         <div class="gallery-item" onclick="openLightbox();currentSlide(6)">
-            <img src="https://via.placeholder.com/600x400/222222/FFFFFF/?text=Campaigns" alt="Campaigns">
+            <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?q=80&w=600&auto=format&fit=crop" alt="Advertising Billboard Campaign">
             <div class="overlay">
                 <div class="text">Ad Campaigns</div>
             </div>
@@ -252,9 +252,7 @@
 
     <div id="myLightbox" class="lightbox">
         <span class="close" onclick="closeLightbox()">&times;</span>
-        
         <img class="lightbox-content" id="lightbox-img">
-
         <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
         <a class="next" onclick="changeSlide(1)">&#10095;</a>
     </div>
@@ -266,15 +264,14 @@
     <script>
         // JAVASCRIPT LOGIC
         
-        // Array of Image Sources (Matches the HTML above)
-        // If you add your own images, update these URLs!
+        // Array of Real Image Sources (Matches the HTML above)
         const images = [
-            "https://via.placeholder.com/600x400/000000/FFFFFF/?text=3D+Animation",
-            "https://via.placeholder.com/600x400/333333/FFFFFF/?text=Brand+Identity",
-            "https://via.placeholder.com/600x400/111111/gold/?text=Logo+Design",
-            "https://via.placeholder.com/600x400/555555/FFFFFF/?text=Web+Development",
-            "https://via.placeholder.com/600x400/000000/gold/?text=Motion+Graphics",
-            "https://via.placeholder.com/600x400/222222/FFFFFF/?text=Campaigns"
+            "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600&auto=format&fit=crop", // 3D Animation
+            "https://images.unsplash.com/photo-1600607686527-6fb886090705?q=80&w=600&auto=format&fit=crop", // Brand Identity
+            "https://images.unsplash.com/photo-1634152962476-4b8a00e1915c?q=80&w=600&auto=format&fit=crop", // Logo Design (UPDATED)
+            "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=600&auto=format&fit=crop",  // Web Development
+            "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=600&auto=format&fit=crop", // Motion Graphics
+            "https://images.unsplash.com/photo-1542204165-65bf26472b9b?q=80&w=600&auto=format&fit=crop"  // Ad Campaigns
         ];
 
         let currentIndex = 0;
